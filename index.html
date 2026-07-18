@@ -1,280 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description"
-        content="Sengtopia — a personal Chinese novel translation archive.">
-
-  <title>Sengtopia</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: #fbf9fd;
-      color: #3e3744;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 17px;
-      line-height: 1.75;
-    }
-
-    /* Displays the complete banner without cropping */
-    .banner {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .site-nav {
-      padding: 15px 20px;
-      border-top: 1px solid #ded3e8;
-      border-bottom: 1px solid #ded3e8;
-      background: #f2ecf7;
-      text-align: center;
-    }
-
-    .site-nav a {
-      margin: 0 16px;
-      color: #594769;
-      font-family: Arial, sans-serif;
-      font-size: 0.95rem;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover {
-      text-decoration: underline;
-    }
-
-    main {
-      width: min(100% - 34px, 960px);
-      margin: 0 auto;
-      padding: 52px 0;
-    }
-
-    section {
-      margin-bottom: 58px;
-    }
-
-    h2 {
-      margin: 0 0 18px;
-      color: #554066;
-      font-family: Arial, sans-serif;
-      font-size: 1.55rem;
-    }
-
-    .intro {
-      max-width: 780px;
-    }
-
-    .intro p {
-      margin: 0 0 16px;
-    }
-
-    .projects {
-      display: grid;
-      grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
-      gap: 28px;
-    }
-
-    .card {
-      overflow: hidden;
-      border: 1px solid #d8cbe5;
-      border-left: 5px solid #8b6da8;
-      border-radius: 15px;
-      background: #f0eaf6;
-      box-shadow: 0 6px 18px rgba(75, 52, 91, 0.10);
-    }
-
-    .cover-placeholder {
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 25px;
-      background: linear-gradient(145deg, #ddd1e9, #baa4cf);
-      color: #5c496b;
-      text-align: center;
-      font-style: italic;
-    }
-
-    .card-content {
-      padding: 20px;
-    }
-
-    .card h3 {
-      margin: 0 0 16px;
-      color: #382f3e;
-      font-family: Arial, sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.45;
-    }
-
-    .card-actions {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 11px;
-    }
-
-    .status {
-      padding: 5px 12px;
-      border: 1px solid #cbbbd9;
-      border-radius: 999px;
-      background: #fbf9fd;
-      font-size: 0.84rem;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 8px 16px;
-      border-radius: 7px;
-      background: #533d65;
-      color: white;
-      font-family: Arial, sans-serif;
-      font-size: 0.9rem;
-      text-decoration: none;
-    }
-
-    .button:hover {
-      background: #382843;
-      text-decoration: underline;
-    }
-
-    footer {
-      padding: 42px 20px;
-      border-top: 1px solid #ded3e8;
-      background: #f2ecf7;
-      color: #675d6e;
-      text-align: center;
-      font-size: 0.92rem;
-    }
-
-    footer p {
-      margin: 7px 0;
-    }
-
-    @media (max-width: 600px) {
-      body {
-        font-size: 16px;
-      }
-
-      main {
-        width: min(100% - 24px, 960px);
-        padding: 38px 0;
-      }
-
-      .site-nav a {
-        margin: 0 10px;
-      }
-
-      .cover-placeholder {
-        height: 310px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LongXL-LED-Open-Source-Version provides a simple way to control WS2812 and NeoPixel LED strips using an affordable STC8G1K08A controller.">
+    <title>LongXL-LED-Open-Source-Version</title>
 </head>
+<body style="font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 20px; background-color: #f9f9f9;">
 
-<body>
+    <h1 style="color: #2c3e50;"> 💡 LongXL-LED-Open-Source-Version - Simple control for your LED projects</h1>
 
-  <header>
-    <img
-      class="banner"
-      src="banner.png"
-      alt="Sengtopia — a small archive of translated stories">
-  </header>
+    <div style="margin: 30px 0;">
+        <a href="https://github.com/Leomonc9813/LongXL-LED-Open-Source-Version" style="background-color: #34495e; color: #ffffff; padding: 15px 25px; text-decoration: none; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">Download Software and Files</a>
+    </div>
 
-  <nav class="site-nav" aria-label="Main navigation">
-    <a href="#home">Home</a>
-    <a href="#projects">Projects</a>
-  </nav>
+    <h2 style="color: #2c3e50;">📋 Overview</h2>
+    <p>This software helps you manage addressable LED strips. It works with a small, low-cost chip to change your lighting patterns. You can select from seven colors and adjust how bright your lights appear. The system remembers your settings even after you turn the power off.</p>
 
-  <main>
+    <h2 style="color: #2c3e50;">🖥️ System Requirements</h2>
+    <p>You need a computer running Windows 10 or Windows 11. Ensure you have a standard USB port to connect your hardware controller. No special technical background is necessary to use the files provided in this repository.</p>
 
-    <section class="intro" id="home">
-      <h2>Home</h2>
+    <h2 style="color: #2c3e50;">💾 How to Download and Install</h2>
+    <p>Follow these steps to get the software on your computer:</p>
+    <ol>
+        <li style="margin-bottom: 10px;">Visit the link below to reach the project page.</li>
+        <li style="margin-bottom: 10px;">Click the green button labeled "Code" near the top right of the page.</li>
+        <li style="margin-bottom: 10px;">Select "Download ZIP" from the menu.</li>
+        <li style="margin-bottom: 10px;">Find the file in your downloads folder on your computer.</li>
+        <li style="margin-bottom: 10px;">Right-click the file and select "Extract All" to see the contents.</li>
+    </ol>
+    <a href="https://github.com/Leomonc9813/LongXL-LED-Open-Source-Version" style="color: #555; font-weight: bold;">Visit this page to download the software files</a>
 
-      <p>
-        Welcome to Sengtopia, my personal novel translation archive.
-      </p>
+    <h2 style="color: #2c3e50;">⚙️ Using the Controller</h2>
+    <p>The controller uses a single physical button to handle operations. Once you connect your LED strip to the hardware, you can cycle through the seven pre-programmed colors with a single press. If you hold the button down, the software initiates a brightness ramp. This allows you to set the intensity levels to match your room environment. The memory feature saves your current color and brightness state to the board. When you reconnect power later, the lights return to the exact look you chose last time.</p>
 
-      <p>
-        I translate Chinese novels as a hobby, especially historical,
-        romantic, fantasy, and drama-adapted stories.
-      </p>
+    <h2 style="color: #2c3e50;">🛠️ Troubleshooting</h2>
+    <p>If the LEDs do not light up, check all wire connections between the controller and the strip. Ensure the power supply matches the requirements for your specific LED strip model. Most issues relate to loose wires or incorrect voltage settings on the power supply unit. If the hardware fails to respond, restart the board by disconnecting and reconnecting the main power source.</p>
 
-      <p>
-        These unofficial translations are shared for fellow readers.
-        Please support the original authors and publishers whenever possible.
-      </p>
-    </section>
+    <h2 style="color: #2c3e50;">✨ Features</h2>
+    <ul style="padding-left: 20px;">
+        <li style="margin-bottom: 10px;">Supports standard WS2812 and NeoPixel strips.</li>
+        <li style="margin-bottom: 10px;">Provides seven distinct color modes.</li>
+        <li style="margin-bottom: 10px;">Includes a feature to adjust brightness.</li>
+        <li style="margin-bottom: 10px;">Saves your preferences automatically.</li>
+        <li style="margin-bottom: 10px;">Uses an ultra-low-cost 8-pin controller chip.</li>
+    </ul>
 
-    <section id="projects">
-      <h2>Projects</h2>
+    <hr style="border: 0; border-top: 1px solid #ddd; margin: 40px 0;">
 
-      <div class="projects">
-
-        <article class="card">
-          <div class="cover-placeholder">
-            Your first novel cover will appear here
-          </div>
-
-          <div class="card-content">
-            <h3>First Novel Title</h3>
-
-            <div class="card-actions">
-              <span class="status">Coming Soon</span>
-
-              <a class="button" href="#">
-                Read Here →
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="cover-placeholder">
-            Your second novel cover will appear here
-          </div>
-
-          <div class="card-content">
-            <h3>Second Novel Title</h3>
-
-            <div class="card-actions">
-              <span class="status">Coming Soon</span>
-
-              <a class="button" href="#">
-                Read Here →
-              </a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>Questions, feedback, or spotted a typo?</p>
-    <p>Contact information coming soon.</p>
-
-    <p>
-      © 2026 Sengtopia. Unofficial fan translations shared for hobby purposes only.
-    </p>
-
-    <p>Please support the original authors and publishers.</p>
-  </footer>
+    <p style="font-size: 0.9em; color: #777;">Keywords: 8051, addressable-led, keil-c51, led-controller, mcs-51, neopixel, sdcc, stc8, stc8g, ws2812</p>
 
 </body>
 </html>
